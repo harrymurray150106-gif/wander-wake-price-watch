@@ -43,5 +43,14 @@
     "kind": "competitor",
     "old_price": 99.99,
     "new_price": 69.99
+  },
+  {
+    "at": "2026-12-02T10:10:52Z",
+    "product_id": "wow-water-walkway",
+    "product_name": "WOW Watersports Inflatable Water Walkway (6 ft x 6 ft Floating Platform)",
+    "retailer": "WOW Sports (official store)",
+    "kind": "competitor",
+    "old_price": 69.99,
+    "new_price": 79.99
   }
 ]

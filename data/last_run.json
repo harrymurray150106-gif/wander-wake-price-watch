@@ -1,6 +1,6 @@
 {
   "checked": 46,
-  "changed": 1,
+  "changed": 0,
   "errors": [
     {
       "product": "wow-resort-island",
@@ -13,5 +13,5 @@
       "error": "HTTP 400"
     }
   ],
-  "run_at": "2026-12-02T10:10:54Z"
+  "run_at": "2026-12-03T12:37:33Z"
 }
